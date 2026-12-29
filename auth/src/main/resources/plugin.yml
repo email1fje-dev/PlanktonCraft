@@ -1,0 +1,7 @@
+name: PlanktonAuth
+version: '1.0'
+main: ir.plankton.auth.PlanktonAuth
+api-version: '1.21'
+commands:
+  register: {aliases: [reg]}
+  login: {aliases: [l]}

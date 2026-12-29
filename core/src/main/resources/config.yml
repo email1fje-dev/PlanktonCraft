@@ -1,0 +1,23 @@
+start-money: 100
+# world name -> scoreboard lines. {rank} {money} {online} {kills} {deaths}
+scoreboards:
+  default:
+    - "&7"
+    - "&fRank: {rank}"
+    - "&fMoney: &a{money}$"
+    - "&fOnline: &b{online}"
+    - "&7"
+    - "&2play.planktoncraft"
+  smp:
+    - "&7"
+    - "&fMoney: &a{money}$"
+    - "&fKills: &c{kills}"
+    - "&fDeaths: &7{deaths}"
+    - "&fRank: {rank}"
+  town:
+    - "&7"
+    - "&fRule: &e{rule}"
+    - "&fSurvivors: &a{alive}"
+    - "&fTime: &b{time}"
+    - "&fCoins: &6{coins}"
+    - "&fRank: {rank}"

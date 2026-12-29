@@ -1,0 +1,7 @@
+name: PlanktonTown
+version: '1.0'
+main: ir.plankton.town.PlanktonTown
+api-version: '1.21'
+depend: [PlanktonCore, PlanktonLobby]
+commands:
+  town: {}

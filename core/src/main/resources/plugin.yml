@@ -1,0 +1,10 @@
+name: PlanktonCore
+version: '1.0'
+main: ir.plankton.core.PlanktonCore
+api-version: '1.21'
+commands:
+  balance: {aliases: [bal, money]}
+  pay: {usage: /pay <player> <amount>}
+  rank: {usage: /rank <player> <rank>, permission: planktoncraft.admin}
+permissions:
+  planktoncraft.admin: {default: op}

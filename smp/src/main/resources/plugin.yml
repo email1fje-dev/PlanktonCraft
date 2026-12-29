@@ -1,0 +1,15 @@
+name: PlanktonSMP
+version: '1.0'
+main: ir.plankton.smp.PlanktonSMP
+api-version: '1.21'
+depend: [PlanktonCore, PlanktonLobby]
+commands:
+  smp: {}
+  spawn: {}
+  rtp: {}
+  sethome: {}
+  home: {}
+  shop: {}
+  sell: {}
+  ah: {}
+  bounty: {}

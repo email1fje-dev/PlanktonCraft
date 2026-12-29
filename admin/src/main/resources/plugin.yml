@@ -1,0 +1,12 @@
+name: PlanktonAdmin
+version: '1.0'
+main: ir.plankton.admin.PlanktonAdmin
+api-version: '1.21'
+commands:
+  ban: {permission: planktoncraft.staff}
+  unban: {permission: planktoncraft.staff}
+  kick: {permission: planktoncraft.staff}
+  mute: {permission: planktoncraft.staff}
+  unmute: {permission: planktoncraft.staff}
+permissions:
+  planktoncraft.staff: {default: op}

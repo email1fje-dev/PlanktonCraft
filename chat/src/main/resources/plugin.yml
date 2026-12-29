@@ -1,0 +1,7 @@
+name: PlanktonChat
+version: '1.0'
+main: ir.plankton.chat.PlanktonChat
+api-version: '1.21'
+commands:
+  msg: {aliases: [tell, w]}
+  r: {}

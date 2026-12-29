@@ -1,0 +1,6 @@
+name: PlanktonLobby
+version: '1.0'
+main: ir.plankton.lobby.PlanktonLobby
+api-version: '1.21'
+commands:
+  lobby: {aliases: [hub]}
